@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Ocean Yazılım "O" markası: kelime markasının O harfinden türetilmiştir -->
+  <rect width="64" height="64" rx="14" fill="#0a0a0a"/>
+  <ellipse cx="32" cy="32" rx="19" ry="18" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+  <ellipse cx="32" cy="33.5" rx="10.5" ry="12.5" transform="rotate(-14 32 33.5)" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="45.5" cy="45" r="4.5" fill="#176bff"/>
+</svg>

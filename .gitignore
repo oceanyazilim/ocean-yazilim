@@ -1,0 +1,24 @@
+# Bağımlılıklar
+node_modules/
+
+# Üretim çıktısı
+dist/
+
+# Günlükler
+*.log
+npm-debug.log*
+
+# Editör / işletim sistemi
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Ortam değişkenleri
+.env
+.env.local
+.env.*.local
+
+# Vite önbelleği
+.vite/

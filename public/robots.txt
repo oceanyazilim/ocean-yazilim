@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: Yayın öncesi gerçek alan adı ile güncelleyin
+Sitemap: https://www.oceanyazilim.com/sitemap.xml
